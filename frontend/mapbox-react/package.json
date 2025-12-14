@@ -1,0 +1,19 @@
+{
+  "name": "mapbox-react",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Disaster Response Map UI",
+  "license": "MIT",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "mapbox-gl": "^2.15.0"
+  }
+}
